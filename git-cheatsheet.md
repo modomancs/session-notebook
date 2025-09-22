@@ -1,3 +1,4 @@
+MOST COMMON COMMANDS FOR GITS
 git status (status)
 git add "name" (to add file or do git add . for all inside folder)
 git rm (to remove file)
@@ -10,6 +11,9 @@ git remote add originin "SSHKey" (makes connection with ex Github)
 git push -u origin "file"
 git push (after line 9 ONLY )
 git clone "SSHKey" (to clone/download)
+
+GIT BRANCHES
+
 git switch -c "name"(to make and switch in to new branch)
 git branch (list your branches)
 git branch -a (same but local and remote)
